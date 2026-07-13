@@ -1,0 +1,1247 @@
+{
+  "id": "gpas",
+  "title": "TCIT GPAS Readiness",
+  "shortTitle": "GPAS Readiness",
+  "framework": "Green Port Award System của APSN",
+  "sourceWorkbook": "TCIT-GPAS-Readiness_1.xlsx",
+  "schemaVersion": "tcit-assessment-v1",
+  "tabName": "GPAS_Raw",
+  "expectedSections": 9,
+  "expectedQuestions": 30,
+  "rubricLevels": 5,
+  "minScore": 1,
+  "maxScore": 5,
+  "overallMode": "mean_of_sections",
+  "bands": [
+    {
+      "min": 1.0,
+      "max": 1.5,
+      "label": "Chưa sẵn sàng"
+    },
+    {
+      "min": 1.5,
+      "max": 2.5,
+      "label": "Chuẩn bị"
+    },
+    {
+      "min": 2.5,
+      "max": 3.5,
+      "label": "Đạt chuẩn GPAS"
+    },
+    {
+      "min": 3.5,
+      "max": 4.5,
+      "label": "Vượt chuẩn"
+    },
+    {
+      "min": 4.5,
+      "max": null,
+      "label": "Mẫu mực APSN"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gpas.s01",
+      "order": 1,
+      "title": "1. Tầm nhìn & Chính sách Xanh (Green Vision & Policy)",
+      "questions": [
+        {
+          "id": "gpas.s01.q01",
+          "order": 1,
+          "title": "1.1 Tầm nhìn Cảng Xanh và cam kết Ban Lãnh đạo:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa hình thành tầm nhìn hoặc tuyên bố cam kết Cảng Xanh."
+            },
+            {
+              "score": 2,
+              "description": "2. Ban Lãnh đạo nhận thức xu hướng Cảng Xanh; đang khởi động thảo luận nội bộ; chưa có tuyên bố chính thức."
+            },
+            {
+              "score": 3,
+              "description": "3. Tầm nhìn Cảng Xanh được phê duyệt và công bố; cam kết Ban Lãnh đạo bằng văn bản; mục tiêu 3 năm rõ ràng; phân bổ ngân sách triển khai."
+            },
+            {
+              "score": 4,
+              "description": "4. Tầm nhìn Cảng Xanh tích hợp vào chiến lược kinh doanh; Ban Lãnh đạo rà soát tiến độ hàng quý; truyền thông toàn tổ chức và công khai."
+            },
+            {
+              "score": 5,
+              "description": "5. Tầm nhìn Cảng Xanh dẫn dắt toàn bộ quyết định đầu tư; CEO là người phát ngôn Cảng Xanh tại diễn đàn APSN; benchmark quốc tế hàng năm."
+            }
+          ],
+          "source": {
+            "sheet": "1 Tầm nhìn",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s01.q02",
+          "order": 2,
+          "title": "1.2 Chính sách môi trường và Cảng Xanh:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa ban hành chính sách môi trường hoặc Cảng Xanh."
+            },
+            {
+              "score": 2,
+              "description": "2. Có chính sách môi trường cơ bản; chưa đề cập cụ thể tiêu chí Cảng Xanh GPAS."
+            },
+            {
+              "score": 3,
+              "description": "3. Chính sách Cảng Xanh đáp ứng 5 nhóm tiêu chí GPAS (năng lượng, nước, chất thải, phát thải, cộng đồng); niêm yết tại cơ sở; truyền thông cho nhân viên."
+            },
+            {
+              "score": 4,
+              "description": "4. Chính sách tích hợp GPAS + TCCS 02:2022 + ISO 14001; rà soát hàng năm dựa trên kết quả giám sát; chia sẻ với hãng tàu và đối tác."
+            },
+            {
+              "score": 5,
+              "description": "5. Chính sách Cảng Xanh toàn diện: GPAS + ISO 14001 + ISO 14064-1 + TCFD + SBTi; phê duyệt cấp HĐQT; kiểm chứng độc lập; đóng góp vào cập nhật tiêu chí APSN."
+            }
+          ],
+          "source": {
+            "sheet": "1 Tầm nhìn",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s01.q03",
+          "order": 3,
+          "title": "1.3 Tuân thủ pháp luật môi trường và giấy phép:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa rà soát đầy đủ yêu cầu pháp luật môi trường áp dụng."
+            },
+            {
+              "score": 2,
+              "description": "2. Nhận diện các quy định chính (ĐTM, giấy phép xả thải, PCCC); một số giấy phép hết hạn hoặc chưa cập nhật."
+            },
+            {
+              "score": 3,
+              "description": "3. Tuân thủ đầy đủ pháp luật môi trường Việt Nam; sổ theo dõi pháp quy cập nhật; tất cả giấy phép còn hiệu lực; báo cáo Sở TNMT đúng hạn."
+            },
+            {
+              "score": 4,
+              "description": "4. Hệ thống quản lý tuân thủ pháp quy số hóa; cảnh báo sớm khi giấy phép sắp hết hạn; kiểm toán pháp quy nội bộ hàng năm; zero vi phạm 3 năm liên tiếp."
+            },
+            {
+              "score": 5,
+              "description": "5. Tuân thủ vượt ngưỡng pháp quy (thắt chặt hơn QCVN 20-30%); tham gia góp ý xây dựng chính sách Cảng Xanh quốc gia; tư vấn cho các cảng khác."
+            }
+          ],
+          "source": {
+            "sheet": "1 Tầm nhìn",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        },
+        {
+          "id": "gpas.s01.q04",
+          "order": 4,
+          "title": "1.4 Cơ cấu tổ chức và nguồn lực cho Cảng Xanh:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa phân công trách nhiệm Cảng Xanh cho bất kỳ bộ phận hoặc cá nhân nào."
+            },
+            {
+              "score": 2,
+              "description": "2. Phân công kiêm nhiệm cho nhân viên HSE; chưa có đội chuyên trách; chưa có ngân sách riêng."
+            },
+            {
+              "score": 3,
+              "description": "3. Đội Cảng Xanh liên phòng ban (HSE, Kỹ thuật, Vận hành) với trưởng nhóm được bổ nhiệm; ngân sách hàng năm; họp hàng tháng."
+            },
+            {
+              "score": 4,
+              "description": "4. Ban Cảng Xanh chính thức với KPI tích hợp vào đánh giá hiệu quả; ngân sách chiếm >1% doanh thu; thành viên Ban Lãnh đạo chủ trì."
+            },
+            {
+              "score": 5,
+              "description": "5. Green Port Director chuyên trách cấp Giám đốc; đội chuyên gia ESG (năng lượng, KNK, dữ liệu, cộng đồng); ngân sách chiếm >2% doanh thu; chương trình phát triển năng lực dài hạn."
+            }
+          ],
+          "source": {
+            "sheet": "1 Tầm nhìn",
+            "question_row": 25,
+            "rubric_rows": [
+              26,
+              27,
+              28,
+              29,
+              30
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s02",
+      "order": 2,
+      "title": "2. Năng lượng & Carbon (Energy & Carbon)",
+      "questions": [
+        {
+          "id": "gpas.s02.q01",
+          "order": 1,
+          "title": "2.1 Kiểm kê và báo cáo tiêu thụ năng lượng:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chỉ có hóa đơn điện và nhiên liệu tổng hợp; chưa phân tách theo nguồn hoặc khu vực."
+            },
+            {
+              "score": 2,
+              "description": "2. Phân tách tiêu thụ điện và nhiên liệu diesel (RTG, xe nâng, tàu lai); tính tổng hàng tháng; chưa có chỉ số cường độ."
+            },
+            {
+              "score": 3,
+              "description": "3. Chỉ số cường độ năng lượng (kWh/TEU) tính toán hàng quý; đường cơ sở (baseline year) xác lập; phân tách theo khu vực (bến bãi, tòa nhà, chiếu sáng)."
+            },
+            {
+              "score": 4,
+              "description": "4. Hệ thống EMS (Energy Management System) tự động theo dõi theo thiết bị; phân tích xu hướng hàng tháng; cảnh báo bất thường; chỉ số kWh/container move."
+            },
+            {
+              "score": 5,
+              "description": "5. EMS tích hợp IoT: đo lường thời gian thực; AI dự báo tiêu thụ; benchmarking quốc tế IAPH/WPSP; chia sẻ dữ liệu với hãng tàu qua API."
+            }
+          ],
+          "source": {
+            "sheet": "2 Năng lượng",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s02.q02",
+          "order": 2,
+          "title": "2.2 Biện pháp tiết kiệm và chuyển đổi năng lượng:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa triển khai biện pháp tiết kiệm năng lượng có hệ thống."
+            },
+            {
+              "score": 2,
+              "description": "2. Biện pháp hành vi (tắt thiết bị, hạn chế chạy không tải); thay thế đèn LED một phần; chưa có kế hoạch chuyển đổi thiết bị."
+            },
+            {
+              "score": 3,
+              "description": "3. LED toàn bộ chiếu sáng; tối ưu lịch vận hành RTG/STS; VFD cho quạt và bơm; solar rooftop đã nghiên cứu khả thi."
+            },
+            {
+              "score": 4,
+              "description": "4. Solar rooftop vận hành (>500 kWp); chuyển đổi RTG diesel sang eRTG (hybrid/điện); shore power chuẩn bị hạ tầng; giảm >15% cường độ năng lượng so với baseline."
+            },
+            {
+              "score": 5,
+              "description": "5. Năng lượng tái tạo đáp ứng >30% nhu cầu; eRTG/eSTS toàn bộ; shore power vận hành; battery storage; giảm >30% cường độ; lộ trình net-zero năng lượng."
+            }
+          ],
+          "source": {
+            "sheet": "2 Năng lượng",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s02.q03",
+          "order": 3,
+          "title": "2.3 Kiểm kê phát thải khí nhà kính (KNK):",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa nhận diện hoặc tính toán phát thải KNK."
+            },
+            {
+              "score": 2,
+              "description": "2. Ước tính sơ bộ Scope 1 (nhiên liệu) từ hóa đơn mua hàng; chưa có phương pháp chuẩn."
+            },
+            {
+              "score": 3,
+              "description": "3. Kiểm kê Scope 1 + Scope 2 hàng năm theo GHG Protocol / ISO 14064-1; chỉ số tCO₂e/TEU xác lập; kế hoạch giảm phát thải 3 năm."
+            },
+            {
+              "score": 4,
+              "description": "4. Kiểm kê Scope 1+2+3 (tàu ghé cảng, xe tải) theo ISO 14064-1; xác minh nội bộ; báo cáo cho hãng tàu theo GLEC Framework; cam kết SBTi."
+            },
+            {
+              "score": 5,
+              "description": "5. Kiểm kê toàn diện xác minh bên thứ ba (ISO 14064-3); mục tiêu SBTi-validated; báo cáo CDP; chia sẻ dữ liệu Scope 3 thời gian thực cho hãng tàu (hỗ trợ CII)."
+            }
+          ],
+          "source": {
+            "sheet": "2 Năng lượng",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        },
+        {
+          "id": "gpas.s02.q04",
+          "order": 4,
+          "title": "2.4 Chương trình JIT Arrival giảm phát thải vũng neo:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Tàu đến cảng theo thứ tự; thời gian neo đậu do phân bổ cầu quyết định; phát thải vũng neo chưa được nhận thức."
+            },
+            {
+              "score": 2,
+              "description": "2. Nhận thức lợi ích JIT; trao đổi ETA với đại lý; chưa có quy trình phối hợp chính thức."
+            },
+            {
+              "score": 3,
+              "description": "3. Thí điểm JIT với 2-3 hãng tàu chính: phối hợp ETA qua cổng thông tin cảng; đo lường thời gian neo đậu trung bình và phát thải tránh được."
+            },
+            {
+              "score": 4,
+              "description": "4. JIT triển khai qua nền tảng số (API/EDI) với >50% chuyến tàu; tích hợp VTS/hoa tiêu; báo cáo phát thải neo đậu cho từng hãng tàu."
+            },
+            {
+              "score": 5,
+              "description": "5. JIT >80% chuyến tàu; tích hợp PCS quốc gia; tính toán phát thải AIS thời gian thực; hỗ trợ CII/EEXI hãng tàu; chia sẻ mô hình JIT với cảng APSN."
+            }
+          ],
+          "source": {
+            "sheet": "2 Năng lượng",
+            "question_row": 25,
+            "rubric_rows": [
+              26,
+              27,
+              28,
+              29,
+              30
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s03",
+      "order": 3,
+      "title": "3. Chất lượng Không khí (Air Quality)",
+      "questions": [
+        {
+          "id": "gpas.s03.q01",
+          "order": 1,
+          "title": "3.1 Giám sát chất lượng không khí khu vực cảng:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa thực hiện đo đạc hoặc giám sát chất lượng không khí."
+            },
+            {
+              "score": 2,
+              "description": "2. Đo đạc bụi (TSP) khi có yêu cầu pháp quy hoặc khiếu nại; kết quả lưu hồ sơ nội bộ."
+            },
+            {
+              "score": 3,
+              "description": "3. Đo đạc PM10, PM2.5, NOx, SOx hàng quý tại ranh giới cảng; so sánh QCVN 05:2023; báo cáo Sở TNMT."
+            },
+            {
+              "score": 4,
+              "description": "4. Trạm quan trắc không khí cố định; giám sát liên tục PM2.5/NOx; dashboard nội bộ; phân tích xu hướng theo ca, gió, hoạt động tàu."
+            },
+            {
+              "score": 5,
+              "description": "5. Giám sát online 24/7 nhiều trạm; dữ liệu công khai (website/app); tích hợp dữ liệu khí thải tàu (MRV); đạt QCVN 05 thắt chặt 20% liên tục."
+            }
+          ],
+          "source": {
+            "sheet": "3 Không khí",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s03.q02",
+          "order": 2,
+          "title": "3.2 Kiểm soát bụi từ hoạt động bãi container và vận chuyển nội bộ:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Bụi phát sinh tự do từ đường nội bộ và hoạt động bãi; chưa có biện pháp kiểm soát."
+            },
+            {
+              "score": 2,
+              "description": "2. Tưới nước đường nội bộ khi bụi nhiều; hạn chế tốc độ xe tải; trồng cây ven đường."
+            },
+            {
+              "score": 3,
+              "description": "3. Mặt đường bãi container bê tông hóa hoặc trải nhựa toàn bộ; hệ thống phun sương tại khu vực phát sinh bụi cao; cây xanh chắn bụi ranh giới."
+            },
+            {
+              "score": 4,
+              "description": "4. Phủ xanh hoặc lắp đặt tấm năng lượng mặt trời trên bãi rỗng; hệ thống lọc bụi cho thiết bị phát sinh bụi; giám sát bụi khu vực nhạy cảm."
+            },
+            {
+              "score": 5,
+              "description": "5. Bãi container phủ xanh/quang năng >30% diện tích rỗng; xe tải nội bộ chuyển đổi điện; đường nội bộ vật liệu giảm bụi; chỉ số bụi cường độ theo dõi."
+            }
+          ],
+          "source": {
+            "sheet": "3 Không khí",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s03.q03",
+          "order": 3,
+          "title": "3.3 Kiểm soát phát thải từ tàu tại bến (OPS / Shore Power):",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Tàu chạy động cơ phụ toàn thời gian cập cảng; chưa có biện pháp giảm phát thải."
+            },
+            {
+              "score": 2,
+              "description": "2. Khuyến khích tàu sử dụng nhiên liệu thấp lưu huỳnh (VLSFO/ULSFO); giám sát hàm lượng lưu huỳnh nhiên liệu theo MARPOL Annex VI."
+            },
+            {
+              "score": 3,
+              "description": "3. Ưu đãi phí cảng cho tàu có CII Rating A/B hoặc sử dụng LNG; ước tính phát thải tàu tại bến; kế hoạch đầu tư shore power."
+            },
+            {
+              "score": 4,
+              "description": "4. Hạ tầng shore power (OPS) cho ≥1 bến; chương trình Environmental Ship Index (ESI) IAPH; giảm >30% phát thải tàu tại bến so với baseline."
+            },
+            {
+              "score": 5,
+              "description": "5. Shore power vận hành đầy đủ; >50% tàu sử dụng OPS; chương trình Green Corridor với hãng tàu; sẵn sàng cho tàu LNG/methanol/ammonia; zero emission at berth roadmap."
+            }
+          ],
+          "source": {
+            "sheet": "3 Không khí",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s04",
+      "order": 4,
+      "title": "4. Quản lý Nước (Water Management)",
+      "questions": [
+        {
+          "id": "gpas.s04.q01",
+          "order": 1,
+          "title": "4.1 Hiệu quả sử dụng nước và tiết kiệm nước sạch:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa theo dõi tiêu thụ nước theo khu vực; chưa có biện pháp tiết kiệm."
+            },
+            {
+              "score": 2,
+              "description": "2. Theo dõi hóa đơn nước tổng hàng tháng; biện pháp tiết kiệm cơ bản (vòi tiết kiệm, sửa rò rỉ)."
+            },
+            {
+              "score": 3,
+              "description": "3. Chỉ số m³/TEU tính toán hàng quý; đồng hồ phân khu vực; mục tiêu giảm 5%/năm; thu hồi nước mưa quy mô nhỏ."
+            },
+            {
+              "score": 4,
+              "description": "4. Thu hồi nước mưa quy mô lớn (bể chứa, lọc sơ bộ); tái sử dụng nước thải sau xử lý cho rửa bãi/tưới cây; giảm >25% nước sạch so với baseline."
+            },
+            {
+              "score": 5,
+              "description": "5. Chiến lược water-neutral: thu hồi nước mưa + tái sử dụng nước thải đáp ứng >50% nhu cầu phi sinh hoạt; sensor rò rỉ IoT; chỉ số m³/TEU top 25% quốc tế."
+            }
+          ],
+          "source": {
+            "sheet": "4 Nước",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s04.q02",
+          "order": 2,
+          "title": "4.2 Xử lý nước thải sinh hoạt và công nghiệp:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Nước thải xả trực tiếp hoặc chỉ qua bể tự hoại; chưa đạt quy chuẩn."
+            },
+            {
+              "score": 2,
+              "description": "2. Hệ thống xử lý nước thải sinh hoạt hoạt động; đạt QCVN 14 cột B; chưa giám sát liên tục."
+            },
+            {
+              "score": 3,
+              "description": "3. Xử lý đạt QCVN 14 cột A (sinh hoạt) và QCVN 40 cột B (công nghiệp); giám sát hàng tháng; báo cáo pháp quy đúng hạn."
+            },
+            {
+              "score": 4,
+              "description": "4. Xử lý đạt QCVN cột A; giám sát tự động online; tái sử dụng nước sau xử lý cho tưới cây xanh và rửa bãi; hồ sơ đầy đủ."
+            },
+            {
+              "score": 5,
+              "description": "5. Công nghệ xử lý tiên tiến (MBR/RO); tái sử dụng >60% nước thải; zero liquid discharge (ZLD) cho dòng công nghiệp; giám sát online 24/7 kết nối Sở TNMT."
+            }
+          ],
+          "source": {
+            "sheet": "4 Nước",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s04.q03",
+          "order": 3,
+          "title": "4.3 Bảo vệ chất lượng nước biển khu vực cảng:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa giám sát chất lượng nước biển; rủi ro ô nhiễm từ hoạt động cảng chưa được đánh giá."
+            },
+            {
+              "score": 2,
+              "description": "2. Lấy mẫu nước biển khi có sự cố hoặc yêu cầu; nhận thức rủi ro tràn dầu nhưng chưa có quy trình."
+            },
+            {
+              "score": 3,
+              "description": "3. Giám sát chất lượng nước biển hàng quý (pH, DO, dầu mỡ, TSS); kế hoạch ứng phó tràn dầu (OSRP) Cấp 1; hệ thống phao quây dầu sẵn sàng."
+            },
+            {
+              "score": 4,
+              "description": "4. Giám sát hàng tháng tại ≥3 điểm; OSRP Cấp 1+2 phối hợp Cảng vụ/Cảnh sát biển; tập huấn hàng năm; first flush treatment cho nước mưa bãi."
+            },
+            {
+              "score": 5,
+              "description": "5. Giám sát online 24/7 (sensor tự động); chia sẻ dữ liệu với cộng đồng ngư dân; OSRP Cấp 3 (khu vực ĐNA); chương trình bảo vệ hệ sinh thái biển xung quanh."
+            }
+          ],
+          "source": {
+            "sheet": "4 Nước",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s05",
+      "order": 5,
+      "title": "5. Quản lý Chất thải (Waste Management)",
+      "questions": [
+        {
+          "id": "gpas.s05.q01",
+          "order": 1,
+          "title": "5.1 Phân loại, thu gom và tái chế chất thải:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chất thải thu gom chung; chưa phân loại; chưa theo dõi khối lượng."
+            },
+            {
+              "score": 2,
+              "description": "2. Phân loại cơ bản (sinh hoạt / nguy hại); thùng rác có nhãn; theo dõi tổng khối lượng hàng tháng."
+            },
+            {
+              "score": 3,
+              "description": "3. Phân loại 4 nhóm (tái chế, hữu cơ, thông thường, nguy hại); chỉ số kg/TEU tính toán; tỷ lệ tái chế >30%; hợp đồng với đơn vị tái chế có phép."
+            },
+            {
+              "score": 4,
+              "description": "4. Phân loại chi tiết (giấy, nhựa, kim loại, gỗ pallet); tỷ lệ tái chế >50%; theo dõi hàng quý; chương trình giảm thiểu tại nguồn; phân tích dòng chất thải."
+            },
+            {
+              "score": 5,
+              "description": "5. Hệ thống quản lý chất thải tuần hoàn; tỷ lệ tái chế >70%; chất thải ra bãi chôn lấp <10%; lộ trình zero waste to landfill; báo cáo công khai."
+            }
+          ],
+          "source": {
+            "sheet": "5 Chất thải",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s05.q02",
+          "order": 2,
+          "title": "5.2 Quản lý chất thải nguy hại (CTNH):",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. CTNH chưa phân loại riêng; kho lưu chứa chưa đạt quy chuẩn."
+            },
+            {
+              "score": 2,
+              "description": "2. CTNH phân loại riêng; hợp đồng xử lý với đơn vị có phép; kho chứa đang nâng cấp."
+            },
+            {
+              "score": 3,
+              "description": "3. Kho CTNH đạt QCVN 07:2009; sổ quản lý CTNH theo TT 02/2022/TT-BTNMT; SDS/MSDS đầy đủ; đào tạo nhân viên; báo cáo định kỳ."
+            },
+            {
+              "score": 4,
+              "description": "4. Hệ thống tracking CTNH từ phát sinh đến xử lý cuối; kiểm toán nhà xử lý hàng năm; giảm thiểu tại nguồn; tỷ lệ CTNH phát sinh giảm >10%/năm."
+            },
+            {
+              "score": 5,
+              "description": "5. CTNH được giảm thiểu tối đa; chương trình thay thế hóa chất xanh; tracking số hóa toàn chuỗi; kiểm chứng bên thứ ba; chia sẻ thực tiễn APSN."
+            }
+          ],
+          "source": {
+            "sheet": "5 Chất thải",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s05.q03",
+          "order": 3,
+          "title": "5.3 Tiếp nhận chất thải từ tàu biển (Ship Waste Reception — MARPOL):",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa có cơ sở vật chất tiếp nhận chất thải tàu theo yêu cầu MARPOL."
+            },
+            {
+              "score": 2,
+              "description": "2. Tiếp nhận chất thải tàu qua đơn vị bên ngoài khi được yêu cầu; quy trình chưa văn bản hóa; phí chưa minh bạch."
+            },
+            {
+              "score": 3,
+              "description": "3. Cơ sở PRF (Port Reception Facility) đáp ứng MARPOL Annex I, IV, V; quy trình văn bản hóa; biểu phí công khai; thông báo trên website."
+            },
+            {
+              "score": 4,
+              "description": "4. PRF đáp ứng MARPOL Annex I-VI; theo dõi điện tử (eLog); phối hợp Cảng vụ; thời gian phản hồi yêu cầu <4 giờ; chương trình ưu đãi cho tàu xanh."
+            },
+            {
+              "score": 5,
+              "description": "5. PRF hiện đại: xử lý tại chỗ (oily water separator, compactor); tích hợp hệ thống PRF quốc tế (GISIS); ưu đãi phí cho tàu ESI điểm cao; dữ liệu chia sẻ với APSN."
+            }
+          ],
+          "source": {
+            "sheet": "5 Chất thải",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s06",
+      "order": 6,
+      "title": "6. Tiếng ồn & Đa dạng Sinh học (Noise & Biodiversity)",
+      "questions": [
+        {
+          "id": "gpas.s06.q01",
+          "order": 1,
+          "title": "6.1 Giám sát và kiểm soát tiếng ồn:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa giám sát tiếng ồn; chưa có biện pháp giảm ồn."
+            },
+            {
+              "score": 2,
+              "description": "2. Đo tiếng ồn khi có khiếu nại; nhận thức quy chuẩn QCVN 26:2010 nhưng chưa đo định kỳ."
+            },
+            {
+              "score": 3,
+              "description": "3. Đo tiếng ồn ranh giới cảng hàng quý; quy định tốc độ, hạn chế horn ban đêm; tường chắn tiếng ồn khu vực nhạy cảm."
+            },
+            {
+              "score": 4,
+              "description": "4. Trạm đo cố định; giám sát liên tục; phân tích theo ca và loại hoạt động; thiết bị giảm ồn (eRTG, cách âm phát điện); bản đồ tiếng ồn."
+            },
+            {
+              "score": 5,
+              "description": "5. Giám sát online 24/7; chia sẻ dữ liệu cộng đồng; thiết bị cảng thế hệ mới (điện, giảm ồn); vùng đệm sinh thái; chỉ số dB/container move cải thiện liên tục."
+            }
+          ],
+          "source": {
+            "sheet": "6 Tiếng ồn",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s06.q02",
+          "order": 2,
+          "title": "6.2 Bảo tồn đa dạng sinh học và hệ sinh thái:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa nhận diện giá trị sinh thái khu vực xung quanh cảng."
+            },
+            {
+              "score": 2,
+              "description": "2. Nhận thức rừng ngập mặn, bãi triều xung quanh Cái Mép; chưa có khảo sát hoặc chương trình bảo tồn."
+            },
+            {
+              "score": 3,
+              "description": "3. Khảo sát đa dạng sinh học ban đầu (flora, fauna, marine); cam kết no-net-loss; tuân thủ yêu cầu ĐTM; trồng cây xanh khuôn viên."
+            },
+            {
+              "score": 4,
+              "description": "4. Chương trình bảo tồn: phục hồi rừng ngập mặn; giám sát sinh vật biển hàng năm; hợp tác viện nghiên cứu; vùng đệm sinh thái >15% diện tích."
+            },
+            {
+              "score": 5,
+              "description": "5. Kế hoạch quản lý đa dạng sinh học (BMP); net positive impact; chứng nhận PIANC Working with Nature; giám sát liên tục; đóng góp mạng lưới bảo tồn khu vực."
+            }
+          ],
+          "source": {
+            "sheet": "6 Tiếng ồn",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s06.q03",
+          "order": 3,
+          "title": "6.3 Cảnh quan xanh và hạ tầng sinh thái:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Khuôn viên cảng trống trải; rất ít hoặc chưa có cây xanh."
+            },
+            {
+              "score": 2,
+              "description": "2. Cây xanh ven đường nội bộ; vườn hoa khu vực văn phòng; tỷ lệ xanh <10% diện tích."
+            },
+            {
+              "score": 3,
+              "description": "3. Tỷ lệ cây xanh >15%; kế hoạch cảnh quan được phê duyệt; tưới tiêu tiết kiệm; sử dụng cây bản địa chịu mặn."
+            },
+            {
+              "score": 4,
+              "description": "4. Hạ tầng xanh tích hợp: vùng đệm ranh giới, hàng rào cây chắn bụi/ồn, bioswale thoát nước; tỷ lệ xanh >20%; bảo trì chuyên nghiệp."
+            },
+            {
+              "score": 5,
+              "description": "5. Green infrastructure tiên tiến: green roof, bãi đỗ xe sinh thái, SuDS, solar + green kết hợp; tỷ lệ xanh >25%; chứng nhận LOTUS/EDGE; chia sẻ mô hình APSN."
+            }
+          ],
+          "source": {
+            "sheet": "6 Tiếng ồn",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s07",
+      "order": 7,
+      "title": "7. An toàn, Sức khỏe & An ninh (HSS)",
+      "questions": [
+        {
+          "id": "gpas.s07.q01",
+          "order": 1,
+          "title": "7.1 Hệ thống quản lý ATVSLĐ:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa có hệ thống quản lý ATVSLĐ; xử lý sự cố theo từng trường hợp."
+            },
+            {
+              "score": 2,
+              "description": "2. Quy trình ATVSLĐ cơ bản; đào tạo nhập môn; hồ sơ tai nạn được lưu; chưa phân tích xu hướng."
+            },
+            {
+              "score": 3,
+              "description": "3. Hệ thống ATVSLĐ theo cấu trúc ISO 45001 hoặc tương đương; đào tạo hàng năm; phân tích LTIFR hàng quý; kế hoạch hành động khắc phục."
+            },
+            {
+              "score": 4,
+              "description": "4. ISO 45001 chứng nhận; tích hợp với EMS (ISO 14001); LTIFR <2.0; chương trình hành vi an toàn (BBS); kiểm toán nội bộ hàng quý."
+            },
+            {
+              "score": 5,
+              "description": "5. LTIFR <1.0 liên tục 3 năm; văn hóa an toàn proactive; đánh giá rủi ro theo thời gian thực; chương trình sức khỏe nghề nghiệp; chia sẻ thực tiễn APSN."
+            }
+          ],
+          "source": {
+            "sheet": "7 An toàn",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s07.q02",
+          "order": 2,
+          "title": "7.2 Chuẩn bị và ứng phó tình huống khẩn cấp đặc thù cảng:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Kế hoạch ứng phó khẩn cấp (KPUKC) chung; chưa có kịch bản riêng cho cảng biển."
+            },
+            {
+              "score": 2,
+              "description": "2. KPUKC bao gồm cháy nổ và sơ tán; chưa có kế hoạch ứng phó bão, tràn dầu (OSRP) hoặc sự cố hàng nguy hiểm (DG)."
+            },
+            {
+              "score": 3,
+              "description": "3. KPUKC toàn diện: bão, tràn dầu (OSRP Cấp 1), DG spill (IMDG), ngập lụt; diễn tập hàng năm tất cả ca; phối hợp Cảng vụ."
+            },
+            {
+              "score": 4,
+              "description": "4. OSRP Cấp 1+2 phối hợp Cảnh sát biển; diễn tập kịch bản bão siêu cường; BCP cho ngập 3-5 ngày; hồ sơ phân tích kết quả diễn tập."
+            },
+            {
+              "score": 5,
+              "description": "5. OSRP Cấp 3 (khu vực ĐNA); diễn tập khí hậu (TCFD-informed); chia sẻ nguồn lực với cảng lân cận và cộng đồng; rà soát 3 năm/lần theo IPCC."
+            }
+          ],
+          "source": {
+            "sheet": "7 An toàn",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s07.q03",
+          "order": 3,
+          "title": "7.3 An ninh cảng biển (ISPS Code):",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Tuân thủ ISPS ở mức tối thiểu; kế hoạch an ninh chưa được rà soát gần đây."
+            },
+            {
+              "score": 2,
+              "description": "2. Kế hoạch an ninh cảng (PFSP) được phê duyệt; đánh giá an ninh cảng (PFSA) thực hiện; nhân sự PFSO được bổ nhiệm."
+            },
+            {
+              "score": 3,
+              "description": "3. PFSP cập nhật hàng năm; PFSO được đào tạo chuyên sâu; hệ thống CCTV và kiểm soát truy cập đầy đủ; diễn tập an ninh hàng năm."
+            },
+            {
+              "score": 4,
+              "description": "4. Hệ thống an ninh tích hợp (CCTV AI, kiểm soát sinh trắc, drone tuần tra); đánh giá PFSA bởi bên thứ ba; zero sự cố an ninh 3 năm."
+            },
+            {
+              "score": 5,
+              "description": "5. An ninh mạng (cybersecurity) tích hợp; hệ thống phát hiện xâm nhập; hợp tác tình báo an ninh hàng hải khu vực; chia sẻ mô hình APSN."
+            }
+          ],
+          "source": {
+            "sheet": "7 An toàn",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s08",
+      "order": 8,
+      "title": "8. Cộng đồng & Minh bạch (Community & Transparency)",
+      "questions": [
+        {
+          "id": "gpas.s08.q01",
+          "order": 1,
+          "title": "8.1 Tham vấn và tương tác cộng đồng xung quanh cảng:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa có kênh tương tác chính thức với cộng đồng xung quanh."
+            },
+            {
+              "score": 2,
+              "description": "2. Phản hồi khi cộng đồng phản ánh trực tiếp; đường dây nóng tiếp nhận khiếu nại; chưa có tham vấn chủ động."
+            },
+            {
+              "score": 3,
+              "description": "3. Cuộc họp cộng đồng hàng năm; thông báo hoạt động và tác động; cơ chế khiếu nại văn bản hóa; phản hồi trong 30 ngày."
+            },
+            {
+              "score": 4,
+              "description": "4. Ủy ban Quan hệ Cộng đồng họp quý; đối thoại mở; giám sát môi trường có đại diện cộng đồng; báo cáo cộng đồng hàng năm."
+            },
+            {
+              "score": 5,
+              "description": "5. Đồng giám sát môi trường biển (citizen monitoring); cơ chế khiếu nại đánh giá độc lập 2 năm/lần; chương trình tham gia ra quyết định cho dự án mở rộng."
+            }
+          ],
+          "source": {
+            "sheet": "8 Cộng đồng",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s08.q02",
+          "order": 2,
+          "title": "8.2 Minh bạch và báo cáo hiệu quả Cảng Xanh:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa có báo cáo hiệu quả môi trường công khai."
+            },
+            {
+              "score": 2,
+              "description": "2. Báo cáo tuân thủ pháp quy cho cơ quan quản lý; thông tin Cảng Xanh trên website mức độ cơ bản."
+            },
+            {
+              "score": 3,
+              "description": "3. Báo cáo Cảng Xanh hàng năm theo 5 nhóm GPAS; chia sẻ với hãng tàu và APSN; công bố trên website."
+            },
+            {
+              "score": 4,
+              "description": "4. Báo cáo ESG/Sustainability hàng năm theo GRI Standards; bao gồm GPAS + ISO 14064-1 + TCFD; công bố cho nhà đầu tư và công chúng."
+            },
+            {
+              "score": 5,
+              "description": "5. Báo cáo ESG tích hợp kiểm chứng độc lập; xếp hạng ESG quốc tế (MSCI/Sustainalytics); dashboard dữ liệu Cảng Xanh công khai thời gian thực."
+            }
+          ],
+          "source": {
+            "sheet": "8 Cộng đồng",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s08.q03",
+          "order": 3,
+          "title": "8.3 Đóng góp phát triển kinh tế-xã hội địa phương:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa có chương trình đóng góp cộng đồng có hệ thống."
+            },
+            {
+              "score": 2,
+              "description": "2. Hỗ trợ từ thiện lẻ tẻ (bão, lũ, Tết); chưa có chiến lược CSR/CSV."
+            },
+            {
+              "score": 3,
+              "description": "3. Chương trình CSR thường niên: học bổng, hỗ trợ y tế, cơ sở hạ tầng cộng đồng; ưu tiên tuyển dụng lao động địa phương."
+            },
+            {
+              "score": 4,
+              "description": "4. CSV (Creating Shared Value): tuyển dụng địa phương >60%; đào tạo nghề cho thanh niên; hỗ trợ ngư dân chuyển đổi sinh kế; đo lường tác động."
+            },
+            {
+              "score": 5,
+              "description": "5. Đối tác phát triển bền vững dài hạn: chương trình sinh kế xanh cộng đồng ven biển; đo lường SROI; cam kết Positive Community Impact; chia sẻ mô hình APSN."
+            }
+          ],
+          "source": {
+            "sheet": "8 Cộng đồng",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gpas.s09",
+      "order": 9,
+      "title": "9. Đổi mới & Cải tiến Liên tục (Innovation & CI)",
+      "questions": [
+        {
+          "id": "gpas.s09.q01",
+          "order": 1,
+          "title": "9.1 Ứng dụng công nghệ xanh và số hóa:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Quản lý dữ liệu môi trường thủ công (giấy, Excel); chưa thử nghiệm công nghệ xanh."
+            },
+            {
+              "score": 2,
+              "description": "2. Một số dữ liệu số hóa; theo dõi xu hướng công nghệ xanh ngành cảng; chưa có thí điểm."
+            },
+            {
+              "score": 3,
+              "description": "3. Phần mềm quản lý Cảng Xanh: nhập liệu, dashboard, báo cáo tự động; thí điểm ≥1 công nghệ xanh (solar, eRTG, tái sử dụng nước)."
+            },
+            {
+              "score": 4,
+              "description": "4. Hệ thống IoT tích hợp: sensor năng lượng, nước, không khí, tiếng ồn; AI phân tích và tối ưu; ≥2 công nghệ xanh triển khai; R&D hợp tác đại học."
+            },
+            {
+              "score": 5,
+              "description": "5. Digital twin cảng xanh: mô phỏng tối ưu vận hành; AI dự báo phát thải; blockchain cho carbon credit; trung tâm đổi mới Cảng Xanh; chia sẻ với APSN."
+            }
+          ],
+          "source": {
+            "sheet": "9 Đổi mới",
+            "question_row": 4,
+            "rubric_rows": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "gpas.s09.q02",
+          "order": 2,
+          "title": "9.2 Mua sắm xanh và chuỗi cung ứng bền vững:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Quyết định mua sắm chỉ dựa trên giá và chất lượng kỹ thuật."
+            },
+            {
+              "score": 2,
+              "description": "2. Ưu tiên một số sản phẩm thân thiện (LED, giấy tái chế, dầu sinh học); chưa có chính sách mua sắm xanh chính thức."
+            },
+            {
+              "score": 3,
+              "description": "3. Chính sách mua sắm xanh văn bản hóa; tiêu chí môi trường trong đánh giá nhà cung cấp (>10% trọng số); ưu tiên nhà cung cấp có ISO 14001."
+            },
+            {
+              "score": 4,
+              "description": "4. Bộ tiêu chí mua sắm xanh tất cả hạng mục; LCA cho thiết bị lớn; yêu cầu nhà cung cấp báo cáo phát thải; kiểm toán chuỗi cung ứng."
+            },
+            {
+              "score": 5,
+              "description": "5. Scope 3 procurement emissions tracked; nhà cung cấp cam kết SBTi; chương trình kinh tế tuần hoàn (tái sử dụng, refurbish); báo cáo chuỗi cung ứng bền vững."
+            }
+          ],
+          "source": {
+            "sheet": "9 Đổi mới",
+            "question_row": 11,
+            "rubric_rows": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        },
+        {
+          "id": "gpas.s09.q03",
+          "order": 3,
+          "title": "9.3 Chia sẻ kiến thức và tham gia mạng lưới APSN:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa tham gia hoạt động mạng lưới APSN hoặc cộng đồng Cảng Xanh quốc tế."
+            },
+            {
+              "score": 2,
+              "description": "2. Tham dự hội nghị APSN/IAPH; theo dõi xu hướng; chưa chia sẻ kinh nghiệm hoặc trình bày."
+            },
+            {
+              "score": 3,
+              "description": "3. Trình bày thực tiễn TCIT tại hội nghị APSN; tham gia nhóm công tác kỹ thuật; chia sẻ dữ liệu GPAS hàng năm."
+            },
+            {
+              "score": 4,
+              "description": "4. Vai trò tích cực trong mạng lưới APSN: mentoring cảng mới; đóng góp cập nhật tiêu chí GPAS; tổ chức study tour; tham gia benchmarking."
+            },
+            {
+              "score": 5,
+              "description": "5. Vai trò lãnh đạo: Chủ trì nhóm công tác APSN; đóng góp chuẩn mực quốc tế; trung tâm đào tạo Cảng Xanh khu vực; xuất bản case study; tham gia WPSP World Ports Sustainability."
+            }
+          ],
+          "source": {
+            "sheet": "9 Đổi mới",
+            "question_row": 18,
+            "rubric_rows": [
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        },
+        {
+          "id": "gpas.s09.q04",
+          "order": 4,
+          "title": "9.4 Cải tiến liên tục và lộ trình nâng cấp chứng nhận GPAS:",
+          "rubrics": [
+            {
+              "score": 1,
+              "description": "1. Chưa có kế hoạch cải tiến hoặc lộ trình nâng cấp chứng nhận GPAS."
+            },
+            {
+              "score": 2,
+              "description": "2. Nhận thức cần cải tiến; bắt đầu xác định khoảng trống so với tiêu chí GPAS hiện hành."
+            },
+            {
+              "score": 3,
+              "description": "3. Kế hoạch cải tiến Cảng Xanh hàng năm dựa trên kết quả đánh giá GPAS; mục tiêu SMART; phân công trách nhiệm và ngân sách."
+            },
+            {
+              "score": 4,
+              "description": "4. Kế hoạch cải tiến tích hợp vào kế hoạch kinh doanh; rà soát hàng quý bởi Ban Lãnh đạo; mục tiêu nâng hạng GPAS trong chu kỳ tiếp theo."
+            },
+            {
+              "score": 5,
+              "description": "5. Cải tiến liên tục nhúng sâu vào văn hóa tổ chức; đặt mục tiêu vượt tiêu chí GPAS hiện hành; đề xuất tiêu chí mới cho APSN; lộ trình Cảng Xanh 2030."
+            }
+          ],
+          "source": {
+            "sheet": "9 Đổi mới",
+            "question_row": 25,
+            "rubric_rows": [
+              26,
+              27,
+              28,
+              29,
+              30
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
